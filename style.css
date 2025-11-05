@@ -1,0 +1,139 @@
+:root {
+    --primary-color: #007bff;
+    --text-color: #333;     
+    --background-color: #f4f4f9; 
+    --card-background: #fff;  
+    --border-color: #ddd;    
+    --hover-color: #0056b3;
+}
+body.dark-mode {
+    --primary-color: #6c5ce7; 
+    --text-color: #f4f4f9;    
+
+    --background-color: #1a1a2e; 
+    --card-background: #2c2c44; 
+    --border-color: #444;     
+    --hover-color: #8c7ae6;
+}
+
+ {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    transition: background-color 0.3s, color 0.3s; 
+    direction: rtl;
+}
+
+header {
+    background-color: var(--card-background);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+
+    margin: 0 auto;
+    padding: 1rem 2rem;
+}
+
+main {
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 0 2rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+@media (max-width: 768px) {
+    main {
+        grid-template-columns: 1fr; 
+        padding: 0 1rem;
+    }
+
+    nav {
+        flex-direction: column;
+        text-align: center;
+    }
+    nav h1 {
+        margin-bottom: 0.5rem;
+    }
+}
+.profile-section {
+    background-color: var(--card-background);
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    border: 1px solid var(--border-color);
+    transition: background-color 0.3s, border-color 0.3s, box-shadow 0.3s;
+
+}
+
+#hero {
+    grid-column: 1 / -1; 
+    text-align: center;
+}
+
+.profile-img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 1rem;
+    border: 5px solid var(--primary-color);
+}
+
+a {
+    color: var(--primary-color);
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+a:hover {
+    color: var(--hover-color);
+}
+
+ul {
+    list-style-type: none;
+    padding-right: 0;
+}
+
+li {
+    margin-bottom: 0.5rem;
+    border-right: 3px solid var(--primary-color);
+    padding-right: 10px;
+}
+
+#mode-toggle-btn {
+    background-color: var(--primary-color);
+    color: var(--card-background); 
+    border: none;
+
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+#mode-toggle-btn:hover {
+    background-color: var(--hover-color);
+}
+
+footer {
+    text-align: center;
+    padding: 1rem;
+    margin-top: 2rem;
+    border-top: 1px solid var(--border-color);
+    color: var(--text-color);
+}
